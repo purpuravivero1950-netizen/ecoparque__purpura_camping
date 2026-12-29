@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://purpuracampingsenderos.com/sitemap.xml
